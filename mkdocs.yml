@@ -1,6 +1,6 @@
 site_name: "datalab-app-plugin-refine"
 site_description: Documentation for datalab-app-plugin-refine.
-site_url: "https://https://github.com/datalab-industries/datalab-app-plugin-refine.github.io/datalab-app-plugin-refine"
+site_url: "https://datalab-industries.github.io/datalab-app-plugin-refine"
 
 theme:
   name: material
@@ -35,15 +35,15 @@ theme:
   features:
     - content.tabs.link
 
-repo_name: "https://github.com/datalab-industries/datalab-app-plugin-refine/datalab-app-plugin-refine"
-repo_url: "https://github.com/https://github.com/datalab-industries/datalab-app-plugin-refine/datalab-app-plugin-refine"
+repo_name: "datalab-industries/datalab-app-plugin-refine"
+repo_url: "https://github.com/datalab-industries/datalab-app-plugin-refine"
 
 docs_dir: "docs"
 
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/https://github.com/datalab-industries/datalab-app-plugin-refine
+      link: https://github.com/datalab-industries/datalab-app-plugin-refine
 
 markdown_extensions:
   - admonition

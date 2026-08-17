@@ -24,17 +24,22 @@ classifiers = [
     "Topic :: Scientific/Engineering",
 ]
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "bokeh ~= 2.4, < 3.0",
+    "pandas ~= 2.2",
+    "numpy ~= 1.26",  # Match main datalab - bokeh 2.4 is incompatible with numpy 2.x
+    "datalab-server[apps] ~= 0.6",
+]
 
 [project.urls]
-homepage = "https://https://github.com/datalab-industries/datalab-app-plugin-refine.github.io/datalab-app-plugin-refine/"
-repository = "https://github.com/https://github.com/datalab-industries/datalab-app-plugin-refine/datalab-app-plugin-refine"
-documentation = "https://https://github.com/datalab-industries/datalab-app-plugin-refine.github.io/datalab-app-plugin-refine/"
-changelog = "https://github.com/https://github.com/datalab-industries/datalab-app-plugin-refine/datalab-app-plugin-refine/CHANGELOG.md"
+homepage = "https://datalab-industries.github.io/datalab-app-plugin-refine/"
+repository = "https://github.com/datalab-industries/datalab-app-plugin-refine"
+documentation = "https://datalab-industries.github.io/datalab-app-plugin-refine/"
+changelog = "https://github.com/datalab-industries/datalab-app-plugin-refine/blob/main/CHANGELOG.md"
 
 # Edit this entry point with any block classes implemented in this plugin
 [project.entry-points.'pydatalab.apps.plugins']
-example = "datalab_app_plugin_refine.blocks:ExampleDataBlock"
+XRDRefinementBlock = "datalab_app_plugin_refine.blocks:XRDRefinementBlock"
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -95,3 +100,9 @@ exclude_lines = [
     'if typing.TYPE_CHECKING:',
     '^\s*@overload( |$)',
 ]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
